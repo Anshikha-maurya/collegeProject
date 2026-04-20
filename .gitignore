@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+logs/
+*.log   
+coverage/
+.DS_Store
+package-lock.json
+yarn.lock
+package.json
+.env.example
