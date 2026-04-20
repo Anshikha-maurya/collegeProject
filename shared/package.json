@@ -1,0 +1,9 @@
+{
+  "name": "@bookmystay/shared",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    "./roles.js": "./roles.js"
+  }
+}
